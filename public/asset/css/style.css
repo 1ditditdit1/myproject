@@ -1,0 +1,81 @@
+.cont {
+    height: 475px;
+    background-color: #191b1d;
+    width: 31%;
+    position: relative;
+    transition: 0.5s;
+}
+
+.imgsize {
+    width: 100%;
+    height: 300px;
+}
+
+.wit {
+    color: white;
+    padding: 5px;
+    background-color: black;
+}
+
+.lali {
+    color: #aaa5bb;
+}
+
+.ki {
+    color: greenyellow;
+}
+
+.grbox {
+    padding: 8px 12px;
+    background-color: greenyellow;
+    color: black;
+}
+
+.cont:hover {
+    transform: translateY(-5px);
+}
+
+.cont:hover h2 {
+    color: greenyellow !important;
+}
+
+body {
+    padding: 0px 100px;
+}
+
+header,footer {
+    font-family: "BPG Nino Mtavruli", "DejaVu Sans", sans-serif;
+}
+
+.big {
+    height: 700px;
+    width: 45%;
+}
+
+.fill-orange {
+    fill: orange;
+    left: 10px;
+    top: 110px;
+}
+
+.br {
+    left:60px;
+    top:14rem;
+    background-color: #191b1d;
+}
+
+.green {
+    fill: greenyellow;
+}
+
+.fit-content {
+    width:fit-content ;
+}
+
+.h-15 {
+    height: 15%;
+}
+
+.greens {
+        stroke: greenyellow;
+}
